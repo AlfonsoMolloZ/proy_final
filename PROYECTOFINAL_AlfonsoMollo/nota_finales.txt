@@ -1,0 +1,16 @@
+Alumno|Asignatura|Nota_1|Nota_2|Nota_3
+Ana|Matemáticas|14|15|13
+Ana|Comunicación|16|14|15
+Ana|Historia|15|15|14
+Luis|Matemáticas|12|11|13
+Luis|Comunicación|14|12|11
+Luis|Historia|13|12|14
+María|Matemáticas|17|16|18
+María|Comunicación|18|17|16
+María|Historia|17|18|19
+Pedro|Matemáticas|10|12|14
+Pedro|Comunicación|11|10|12
+Pedro|Historia|12|11|13
+Lucía|Matemáticas|18|17|19
+Lucía|Comunicación|17|18|18
+Lucía|Historia|19|18|17
